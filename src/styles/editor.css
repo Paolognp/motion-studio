@@ -1,0 +1,465 @@
+.editor {
+  display: grid;
+  height: 100dvh;
+  min-height: 520px;
+  overflow: hidden;
+  min-width: 810px;
+  font-size: 12px;
+}
+.editor > header,
+.workspaces {
+  padding: 0 12px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  gap: 5px;
+  white-space: nowrap;
+}
+.topbar .wordmark {
+  padding: 0 5px 0 0;
+  font-size: 15px;
+  letter-spacing: -0.55px;
+  background: transparent;
+  gap: 9px;
+  min-width: max-content;
+}
+.wordmark img {
+  width: 29px;
+  height: 29px;
+}
+.divider {
+  height: 20px;
+  width: 1px;
+  background: var(--line);
+  margin-inline: 8px;
+}
+.topbar .projectName {
+  max-width: 22vw;
+  background: none;
+}
+.projectName span,
+.asset .row span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.saveState {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  margin-right: 5px;
+}
+.saveState:before {
+  content: '';
+  height: 5px;
+  width: 5px;
+  background: var(--muted);
+  border-radius: 50%;
+}
+.saveState.saved:before {
+  background: var(--cyan);
+}
+.saveState.error:before {
+  background: #ff7474;
+}
+.topbar > button.primary,
+.topbar > button[data-testid='import'] {
+  padding: 7px 15px;
+}
+.workspaces {
+  background: var(--bg);
+  gap: 3px;
+}
+.workspaces > button:not(.icon) {
+  background: transparent;
+  color: var(--muted);
+  height: 100%;
+  position: relative;
+  border: none;
+  border-radius: 0;
+  font-size: 11.5px;
+  padding: 0 10px;
+}
+.workspaces > button.active {
+  color: var(--ink);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent);
+}
+.workspaces > button.active:after {
+  content: '';
+  height: 2px;
+  background: var(--accent);
+  position: absolute;
+  inset: auto 4px 0;
+}
+.workspaces select {
+  max-width: 140px;
+  padding: 3px;
+  background: var(--panel);
+  font-size: 11px;
+}
+.deck {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+  min-width: 0;
+}
+.deck > aside {
+  background: var(--panel);
+  overflow: hidden;
+}
+.deck > aside[hidden] {
+  display: block !important;
+  visibility: hidden;
+}
+.splitter {
+  background: var(--bg);
+  cursor: col-resize;
+  touch-action: none;
+}
+.splitter:hover {
+  background: var(--accent);
+}
+.splitter.bottom {
+  cursor: row-resize;
+}
+.timelineBox {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+}
+.bin {
+  padding: 8px 12px;
+  overflow: auto;
+  height: 100%;
+  gap: 9px;
+}
+.bin > * {
+  flex-shrink: 0;
+}
+.bin > .row:first-child {
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.bin > .row strong {
+  font-size: 13px;
+}
+.bin .search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  background: var(--bg);
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--muted);
+}
+.search input {
+  padding-inline: 0;
+  background: none;
+  flex: 1;
+  border: none;
+}
+.bin select {
+  padding: 4px 3px;
+  flex: 1;
+  color: var(--muted);
+  background: var(--panel);
+  font-size: 11px;
+  border: 0;
+}
+.filters {
+  color: var(--muted);
+}
+.dropbox {
+  height: 150px;
+  border: 1px dashed var(--line);
+  background: transparent;
+  flex-direction: column;
+  gap: 9px;
+  color: var(--ink);
+}
+.resources {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 9px;
+}
+.asset {
+  background: var(--raised);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  overflow: hidden;
+  min-width: 0;
+  position: relative;
+  cursor: grab;
+}
+.asset:hover,
+.asset:focus-within {
+  border-color: var(--accent);
+}
+.asset .thumb {
+  display: flex;
+  width: 100%;
+  aspect-ratio: 1.7;
+  background: #12111b;
+  border: 0;
+  position: relative;
+  padding: 0;
+  border-radius: 0;
+  cursor: grab;
+  color: #61eed9;
+}
+.asset .thumb img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  pointer-events: none;
+}
+.asset .thumb span,
+.asset .thumb b {
+  position: absolute;
+  bottom: 3px;
+  right: 4px;
+  padding: 1px 3px;
+  background: #05060dcc;
+  font: 10px var(--mono);
+  color: #fff;
+  border-radius: 3px;
+}
+.asset .thumb b {
+  inset: 30% auto auto;
+  background: #982634;
+  font-size: 12px;
+}
+.asset .thumb .fav {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  color: #fec76e;
+}
+.asset > .row {
+  gap: 5px;
+  padding: 6px 6px 2px;
+  font-size: 11px;
+}
+.asset > .row > svg {
+  color: var(--muted);
+  width: 13px;
+  height: 13px;
+}
+.asset .assetActions {
+  padding: 1px 4px 4px;
+  gap: 1px;
+}
+.assetActions button.icon {
+  height: 22px;
+  width: 22px;
+}
+.assetActions button svg {
+  width: 13px;
+  height: 13px;
+}
+.assetActions button.add {
+  background: color-mix(in srgb, var(--accent) 26%, var(--panel));
+  color: var(--ink);
+}
+.resources.list {
+  grid-template-columns: 1fr;
+}
+.list .asset {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+}
+.list .asset .thumb {
+  grid-row: span 2;
+  height: 100%;
+}
+.source > img,
+.source > video {
+  max-height: 180px;
+  width: 100%;
+  object-fit: contain;
+  background: #101014;
+}
+.source label {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+}
+.bin .cue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.monitor {
+  display: grid;
+  grid-template-rows: 39px minmax(0, 1fr) 44px;
+  background: var(--panel);
+  min-width: 0;
+  overflow: hidden;
+  container-type: inline-size;
+}
+.monHead,
+.transport {
+  padding: 0 12px;
+  gap: 5px;
+}
+.monHead small {
+  margin-left: 6px;
+}
+.monHead select {
+  background: none;
+  font-size: 11px;
+  padding: 4px;
+}
+.stage {
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  background: #090a0e;
+  position: relative;
+  display: flex;
+  align-items: safe center;
+  justify-content: safe center;
+  padding: 8px;
+}
+.stageSurface {
+  position: relative;
+  flex-shrink: 0;
+}
+.stageSurface canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+.monError {
+  position: absolute;
+  inset: 40% 10% auto;
+  text-align: center;
+  overflow-wrap: anywhere;
+  background: #28161e;
+  color: white;
+  padding: 12px;
+}
+.guides,
+.guides b {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.guides {
+  background:
+    repeating-linear-gradient(to right, transparent 0 calc(33.333% - 1px), #fff5 calc(33.333% - 1px) 33.333%),
+    repeating-linear-gradient(to bottom, transparent 0 calc(33.333% - 1px), #fff5 calc(33.333% - 1px) 33.333%);
+}
+.guides b {
+  inset: 5%;
+  border: 1px dashed #fff9;
+}
+.guides b + b {
+  inset: 10%;
+  border-color: #46efdc99;
+}
+.manip {
+  position: absolute;
+  pointer-events: none;
+}
+.manip span,
+.manip i {
+  position: absolute;
+  opacity: 0;
+  pointer-events: auto;
+  touch-action: none;
+  width: 12px;
+  height: 12px;
+  left: 42px;
+  top: 42px;
+  cursor: nwse-resize;
+  border: 2px solid white;
+  background: var(--accent);
+  box-shadow: 0 0 0 1px #111;
+  border-radius: 2px;
+}
+.manip i {
+  left: -6px;
+  top: -54px;
+  border-radius: 50%;
+  cursor: crosshair;
+}
+.stage:hover .manip > * {
+  opacity: 1;
+}
+.transport {
+  gap: 3px;
+  white-space: nowrap;
+}
+.transport output {
+  color: var(--cyan);
+  font-size: 12px;
+}
+.transport small {
+  padding-left: 4px;
+}
+.transport button[data-testid='play'] {
+  color: var(--text);
+  width: 34px;
+  background: var(--raised);
+}
+.monitorVolume input {
+  width: 62px;
+}
+@container (width<620px) {
+  .monitorVolume,
+  .transport small {
+    display: none;
+  }
+  .transport {
+    gap: 0;
+  }
+}
+@container (width<440px) {
+  .monHead small,
+  .transport button[title='Stop'],
+  .transport button[title='Detener'] {
+    display: none;
+  }
+  .transport button.icon {
+    width: 22px;
+  }
+  .transport,
+  .monHead {
+    padding: 0 4px;
+  }
+  .transport output {
+    font-size: 10px;
+  }
+}
+@media (max-width: 1180px) {
+  .workspaces > button:not(.icon) {
+    padding: 0 6px;
+  }
+  .wordmark strong {
+    display: none;
+  }
+}
+@media (max-width: 1050px) {
+  .workspaces > button:not(.active) span,
+  .saveState {
+    display: none;
+  }
+  .workspaces > button:not(.icon) {
+    padding: 0 9px;
+  }
+  .topbar {
+    gap: 2px;
+  }
+  .divider {
+    margin-inline: 3px;
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "label": "constant.webm",
+    "inputFrames": 135,
+    "method": "WebCodecs · VP8 + Opus",
+    "renderMs": 372,
+    "video": "vp8",
+    "audio": "opus",
+    "frames": 80,
+    "seconds": 3.22,
+    "flashMs": [
+      600,
+      1400,
+      2200,
+      3000
+    ],
+    "toneMs": [
+      599.646,
+      1399.646,
+      2199.646,
+      2999.646
+    ],
+    "skewMs": [
+      -0.354,
+      -0.354,
+      -0.354,
+      -0.354
+    ]
+  },
+  {
+    "label": "variable.webm",
+    "inputFrames": 90,
+    "method": "WebCodecs · VP8 + Opus",
+    "renderMs": 188,
+    "video": "vp8",
+    "audio": "opus",
+    "frames": 80,
+    "seconds": 3.22,
+    "flashMs": [
+      600,
+      1400,
+      2200,
+      3000
+    ],
+    "toneMs": [
+      599.646,
+      1399.646,
+      2199.646,
+      2999.646
+    ],
+    "skewMs": [
+      -0.354,
+      -0.354,
+      -0.354,
+      -0.354
+    ]
+  },
+  {
+    "label": "constant.mp4",
+    "inputFrames": 135,
+    "method": "WebCodecs · H.264 + FFmpeg · AAC",
+    "renderMs": 878,
+    "video": "h264",
+    "audio": "aac",
+    "frames": 80,
+    "seconds": 3.2,
+    "flashMs": [
+      600,
+      1400,
+      2200,
+      3000
+    ],
+    "toneMs": [
+      600.042,
+      1400.042,
+      2200.042,
+      3000.042
+    ],
+    "skewMs": [
+      0.042,
+      0.042,
+      0.042,
+      0.042
+    ]
+  }
+]

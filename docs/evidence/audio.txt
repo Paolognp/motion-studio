@@ -1,0 +1,38 @@
+Chromium 143.0.7499.0
+SVG geometry and rejected inputs OK
+Rejected bad.mp4 Damaged or unsupported media. Try converting to WebM or WAV.
+Rejected bad.png To avoid active content, convert SVG to PNG before importing.
+Probed signal.aac aac 3.0418140589569163 undefined 44100 1
+Probed signal.flac flac 3 undefined 44100 1
+Probed signal.m4a aac 3.023219954648526 undefined 44100 1
+Probed signal.mkv vp8 3 30 48000 1
+Probed signal.mp3 mp3 3.0302040816326534 undefined 44100 1
+Probed signal.mp4 avc 3 30 48000 1
+Probed signal.ogg vorbis 3.0113378684807253 undefined 44100 1
+Probed signal.wav pcm-s16 3 undefined 44100 1
+Probed signal.webm vp8 3 30 48000 1
+Probed silent.webm vp8 3 30 undefined undefined
+Probed still.gif gif 5 undefined undefined undefined
+Probed still.jpg jpeg 5 undefined undefined undefined
+Probed still.png png 5 undefined undefined undefined
+Probed still.webp webp 5 undefined undefined undefined
+gain 0.0999755859375
+right 0.0999755859375
+before 0
+after 0
+pan L 3.060869691061417e-17
+pan R 0.199951171875
+frequency at 2x 882
+fade-in 0.04991264268755913
+fade-out 0.04991265758872032
+automation 0 0.04991264268755913
+automation 1 0.09988152235746384
+automation 2 0.14985038340091705
+automation 3 0.19981926679611206
+cross 0.0999756008386612
+limiter 0.9800000190734863
+solo-mute 0
+Opus decode 0.5209407210350037
+meter 0.501786470413208
+cold decode 0.5209407210350037
+Audio integration OK

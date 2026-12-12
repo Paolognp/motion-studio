@@ -1,0 +1,232 @@
+{
+  "browser": "Chromium 143.0.7499.0",
+  "node": "24.24.0",
+  "platform": "Linux",
+  "ffmpeg": "7.1.6",
+  "runs": [
+    {
+      "importMs": 137,
+      "renderMs": 2293,
+      "frames": 300,
+      "peak": 0.15091034770011902,
+      "method": "WebCodecs · VP8 + Opus",
+      "decoded": true,
+      "jsHeapMiB": 30,
+      "bytes": 618692,
+      "maxSquareDelta": 0,
+      "tones": [
+        0.1766,
+        0.0531
+      ],
+      "format": "webm",
+      "w": 1280,
+      "h": 720,
+      "seconds": 10,
+      "fps": 30,
+      "codecs": [
+        "vp8",
+        "opus"
+      ],
+      "duration": 10.02,
+      "sha256": "8da9b680de7b3c17f0f2f8b12f5e627f6555b2d0b5261684e060e72396ffab65"
+    },
+    {
+      "importMs": 462,
+      "renderMs": 7042,
+      "frames": 900,
+      "peak": 0.15091034770011902,
+      "method": "WebCodecs · VP8 + Opus",
+      "decoded": true,
+      "jsHeapMiB": 52,
+      "bytes": 1745283,
+      "maxSquareDelta": 0,
+      "tones": [
+        0.1766,
+        0.0531
+      ],
+      "format": "webm",
+      "w": 1280,
+      "h": 720,
+      "seconds": 30,
+      "fps": 30,
+      "codecs": [
+        "vp8",
+        "opus"
+      ],
+      "duration": 30.02,
+      "sha256": "074b7c1051e4cd6fda266020fb4298dfa1c7d0cba0efbd954ea4085d0126ebf5"
+    },
+    {
+      "importMs": 646,
+      "renderMs": 35840,
+      "frames": 1800,
+      "peak": 0.15108633041381836,
+      "method": "WebCodecs · VP8 + Opus",
+      "decoded": true,
+      "jsHeapMiB": 77,
+      "bytes": 4583265,
+      "maxSquareDelta": 0,
+      "tones": [
+        0.1766,
+        0.0531
+      ],
+      "format": "webm",
+      "w": 1920,
+      "h": 1080,
+      "seconds": 60,
+      "fps": 30,
+      "codecs": [
+        "vp8",
+        "opus"
+      ],
+      "duration": 60.02,
+      "sha256": "1aaac7787a3cd6c797ada754239b678baa5753b640f11fe84a96216211bf57b1"
+    },
+    {
+      "importMs": 87,
+      "renderMs": 451,
+      "frames": 60,
+      "peak": 0.15082386136054993,
+      "method": "WebCodecs · VP8 + Opus",
+      "decoded": true,
+      "jsHeapMiB": 13,
+      "bytes": 69923,
+      "tones": [
+        0.1766,
+        0.0531
+      ],
+      "format": "webm",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 30,
+      "codecs": [
+        "vp8",
+        "opus"
+      ],
+      "duration": 2.02,
+      "sha256": "a6cb120050610fdc39572cf8d9f24514b4f1724e00822dd014aff26c72409d9f"
+    },
+    {
+      "importMs": 96,
+      "renderMs": 305,
+      "frames": 50,
+      "peak": 0.15082386136054993,
+      "method": "WebCodecs · VP9 + Opus",
+      "decoded": true,
+      "jsHeapMiB": 14,
+      "bytes": 64524,
+      "tones": [
+        0.1766,
+        0.0531
+      ],
+      "format": "webm",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 25,
+      "codecs": [
+        "vp9",
+        "opus"
+      ],
+      "duration": 2.02,
+      "sha256": "211f60d536dbb2d17bf172bb53d95738edb7cd03b643d7ac7aec9e5aa043b110"
+    },
+    {
+      "importMs": 59,
+      "renderMs": 896,
+      "frames": 60,
+      "peak": 0.15082386136054993,
+      "method": "WebCodecs · H.264 + FFmpeg · AAC",
+      "decoded": true,
+      "jsHeapMiB": 13,
+      "bytes": 62872,
+      "tones": [
+        0.1767,
+        0.0525
+      ],
+      "format": "mp4",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 30,
+      "codecs": [
+        "h264",
+        "aac"
+      ],
+      "duration": 2,
+      "sha256": "e728dd889cbc42207322674f078fd1105993194579e6a832e0806fd1a33203c0"
+    },
+    {
+      "importMs": 50,
+      "renderMs": 23,
+      "frames": 0,
+      "peak": 0.15082386136054993,
+      "method": "PCM 16-bit",
+      "decoded": true,
+      "jsHeapMiB": 12,
+      "bytes": 384044,
+      "tones": [
+        0.1767,
+        0.053
+      ],
+      "format": "wav",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 30,
+      "codecs": [
+        null,
+        "pcm_s16le"
+      ],
+      "duration": 2,
+      "sha256": "56a6207f7f5238345b22d559b6664c05190fa6bc4d98fb896b14807cd32435b8"
+    },
+    {
+      "importMs": 61,
+      "renderMs": 469,
+      "frames": 0,
+      "peak": 0.15082386136054993,
+      "method": "PCM → FFmpeg · MP3",
+      "decoded": true,
+      "jsHeapMiB": 12,
+      "bytes": 41325,
+      "tones": [
+        0.1679,
+        0.0503
+      ],
+      "format": "mp3",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 30,
+      "codecs": [
+        null,
+        "mp3"
+      ],
+      "duration": 2.04,
+      "sha256": "3e615816a9b49a1e214a5e895d756a3a2d74fef7d112f605c9e5bb29bb681e91"
+    },
+    {
+      "importMs": 52,
+      "renderMs": 614,
+      "frames": 24,
+      "peak": 0,
+      "method": "WebCodecs · VP8 → FFmpeg · GIF",
+      "decoded": true,
+      "jsHeapMiB": 12,
+      "bytes": 65573,
+      "format": "gif",
+      "w": 320,
+      "h": 180,
+      "seconds": 2,
+      "fps": 12,
+      "codecs": [
+        "gif",
+        null
+      ],
+      "duration": 2.01,
+      "sha256": "82ba0b72ccdcfcf3e630e7d4404562d93db96b303e4d419982243acaf9498554"
+    }
+  ]
+}

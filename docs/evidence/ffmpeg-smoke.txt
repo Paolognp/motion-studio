@@ -1,0 +1,47 @@
+ffmpeg version 5.1.4 Copyright (c) 2000-2023 the FFmpeg developers
+built with emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.40 (5c27e79dd0a9c4e27ef2326841698cdd4f6b5784)
+configuration: --target-os=none --arch=x86_32 --enable-cross-compile --disable-asm --disable-stripping --disable-programs --disable-doc --disable-debug --disable-runtime-cpudetect --disable-autodetect --nm=emnm --ar=emar --ranlib=emranlib --cc=emcc --cxx=em++ --objcc=emcc --dep-cc=emcc --extra-cflags='-I/opt/include -O3 -msimd128' --extra-cxxflags='-I/opt/include -O3 -msimd128' --disable-pthreads --disable-w32threads --disable-os2threads --enable-gpl --enable-libx264 --enable-libx265 --enable-libvpx --enable-libmp3lame --enable-libtheora --enable-libvorbis --enable-libopus --enable-zlib --enable-libwebp --enable-libfreetype --enable-libfribidi --enable-libass --enable-libzimg
+Confirmed libx264 libmp3lame libvpx libopus libvorbis aac png gif palettegen paletteuse h264 mov webm concat scale pad fps settb anullsrc apad atrim aformat setpts asetpts trim mjpeg pcm_s16le flac
+testing convert mp4
+convert mp4 h264/aac 1.029 234842 B 1072 ms
+testing convert webm
+convert webm vp8/vorbis 1.025 119749 B 632 ms
+testing compress mp4
+compress mp4 h264/aac 1.020998 159777 B 957 ms
+testing extract mp3
+extract mp3 mp3 1.07102 21987 B 693 ms
+testing audio wav
+audio wav pcm_s16le 1.021678 180302 B 436 ms
+testing audio ogg
+audio ogg vorbis 1.021688 10075 B 496 ms
+testing audio ogg
+audio ogg vorbis 1.021688 13069 B 453 ms
+testing audio flac
+audio flac flac 1.021678 27698 B 372 ms
+testing trim mp4
+trim mp4 h264/aac 0.5 77467 B 712 ms
+testing concat mp4
+concat mp4 h264/aac 2 360936 B 1128 ms
+testing concat webm
+concat webm vp8/vorbis 2.003 240701 B 896 ms
+testing gif gif
+gif gif gif 1 35593 B 540 ms
+testing gif gif
+gif gif gif 0.5 25208 B 419 ms
+testing frame png
+frame png png image 24438 B 390 ms
+testing thumb jpg
+thumb jpg mjpeg 0.04 3611 B 498 ms
+testing resize mp4
+resize mp4 h264/aac 1.020998 223174 B 1370 ms
+testing aspect webm
+aspect webm vp8/vorbis 1.025 75152 B 655 ms
+testing mute mp4
+mute mp4 h264 1 138561 B 771 ms
+testing combine mp4
+combine mp4 h264/aac 1.020998 160080 B 934 ms
+testing mux mp4
+mux mp4 h264/aac 1.020998 52128 B 510 ms
+testing proxy webm
+proxy webm vp8 1 57999 B 586 ms
+Abort and corrupt rejection OK

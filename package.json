@@ -1,0 +1,50 @@
+{
+  "name": "motion-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first non-linear video editing for the browser",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "prepare:assets": "node scripts/prepare.mjs",
+    "predev": "npm run prepare:assets",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "prebuild": "npm run prepare:assets",
+    "build": "npm run typecheck && vite build && node scripts/offline.mjs",
+    "test": "vitest run tests/unit tests/integration",
+    "e2e": "playwright test",
+    "preview": "vite preview",
+    "format": "prettier --write src tests"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "0.12.10",
+    "@ffmpeg/ffmpeg": "0.12.15",
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "dexie": "4.4.7",
+    "lucide-react": "0.562.0",
+    "mediabunny": "1.66.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "eslint": "9.39.5",
+    "prettier": "3.10.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}

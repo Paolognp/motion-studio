@@ -1,0 +1,166 @@
+[
+  {
+    "engine": "webkit",
+    "version": "26.0",
+    "errors": [],
+    "home": true,
+    "apis": {
+      "VideoEncoder": true,
+      "AudioEncoder": true,
+      "VideoDecoder": true,
+      "AudioDecoder": true,
+      "WebAssembly": true,
+      "indexedDB": true,
+      "AudioContext": true,
+      "OffscreenCanvas": true,
+      "SharedArrayBuffer": false
+    },
+    "demo": true,
+    "saved": true,
+    "clips": 9,
+    "playback": true,
+    "notice": [],
+    "webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "width": 1280,
+          "height": 720,
+          "nb_read_frames": "30"
+        },
+        {
+          "codec_name": "opus",
+          "nb_read_frames": "50"
+        }
+      ],
+      "format": {
+        "duration": "1.000000"
+      }
+    },
+    "wav": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "nb_read_frames": "12"
+        }
+      ],
+      "format": {
+        "duration": "1.000000"
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "version": "146.0.1",
+    "errors": [],
+    "home": true,
+    "apis": {
+      "VideoEncoder": true,
+      "AudioEncoder": true,
+      "VideoDecoder": true,
+      "AudioDecoder": true,
+      "WebAssembly": true,
+      "indexedDB": true,
+      "AudioContext": true,
+      "OffscreenCanvas": true,
+      "SharedArrayBuffer": false
+    },
+    "demo": true,
+    "saved": true,
+    "clips": 9,
+    "playback": true,
+    "notice": [
+      "Salida de audio suspendida. Vista previa sin sonido."
+    ],
+    "webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "width": 1280,
+          "height": 720,
+          "nb_read_frames": "30"
+        },
+        {
+          "codec_name": "opus",
+          "nb_read_frames": "51"
+        }
+      ],
+      "format": {
+        "duration": "1.020000"
+      }
+    },
+    "wav": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "nb_read_frames": "12"
+        }
+      ],
+      "format": {
+        "duration": "1.000000"
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "version": "143.0.7499.0",
+    "errors": [],
+    "home": true,
+    "apis": {
+      "VideoEncoder": true,
+      "AudioEncoder": true,
+      "VideoDecoder": true,
+      "AudioDecoder": true,
+      "WebAssembly": true,
+      "indexedDB": true,
+      "AudioContext": true,
+      "OffscreenCanvas": true,
+      "SharedArrayBuffer": false
+    },
+    "demo": true,
+    "saved": true,
+    "clips": 9,
+    "playback": true,
+    "notice": [],
+    "webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "width": 1280,
+          "height": 720,
+          "nb_read_frames": "30"
+        },
+        {
+          "codec_name": "opus",
+          "nb_read_frames": "51"
+        }
+      ],
+      "format": {
+        "duration": "1.020000"
+      }
+    },
+    "wav": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "nb_read_frames": "12"
+        }
+      ],
+      "format": {
+        "duration": "1.000000"
+      }
+    }
+  }
+]

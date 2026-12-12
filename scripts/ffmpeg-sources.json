@@ -1,0 +1,110 @@
+[
+  {
+    "name": "ffmpeg.wasm-v12.15.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/ffmpeg.wasm/tar.gz/v12.15",
+    "commit": "71aa99d37c02a7b4c435275ca9ef50e612f6efa1",
+    "sha256": "98e473f975e4aa6e5836d99078c40db5d8f4ea52685e6411025f2d7b876a7569"
+  },
+  {
+    "name": "zimg-release-3.0.5.tar.gz",
+    "url": "https://codeload.github.com/sekrit-twc/zimg/tar.gz/release-3.0.5",
+    "commit": "e5b0de6bebbcbc66732ed5afaafef6b2c7dfef87",
+    "sha256": "a9a0226bf85e0d83c41a8ebe4e3e690e1348682f6a2a7838f1b8cbff1b799bcf"
+  },
+  {
+    "name": "SDL-release-2.24.2.tar.gz",
+    "url": "https://codeload.github.com/libsdl-org/SDL/tar.gz/release-2.24.2",
+    "commit": "55b03c7493a7abed33cf803d1380a40fa8af903f",
+    "sha256": "be08ca66d11b1743996cb69a9b6c44771e16084a2dbcb4b61e52d9ac4983f4fc"
+  },
+  {
+    "name": "x264-4-cores.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/x264/tar.gz/4-cores",
+    "commit": "33cac6b77d5b9259c552156013a817ab23119612",
+    "sha256": "cc64a8972d47d835c9f7626b735bf270b81c9a8197c250e75dfe0dfdc7835b10"
+  },
+  {
+    "name": "x265-3.4.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/x265/tar.gz/3.4",
+    "commit": "2bb5520e9596f361bf0ed81b3b8da0d7fd999069",
+    "sha256": "abd37f4ab99570fcf2272c47239653204b0854ea5ef19df3729112aaa1f6f311"
+  },
+  {
+    "name": "libvpx-v1.13.1.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/libvpx/tar.gz/v1.13.1",
+    "commit": "10b9492dcf05b652e2e4b370e205bd605d421972",
+    "sha256": "00dae80465567272abd077f59355f95ac91d7809a2d3006f9ace2637dd429d14"
+  },
+  {
+    "name": "lame-master.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/lame/tar.gz/master",
+    "commit": "2badea1974ae36cb8312afe99cff1e6b3b5decee",
+    "sha256": "462522855b5406ee9e083a23a105ff8342fc0648a07fd9d0c50545c337ff6634"
+  },
+  {
+    "name": "Ogg-v1.3.4.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/Ogg/tar.gz/v1.3.4",
+    "commit": "bada45718453ac27b56773ae663f7e65112f6a6e",
+    "sha256": "17e130f823c497ae6be169838389b502a2e8789bad208bb6e39db4618f1f4ece"
+  },
+  {
+    "name": "theora-v1.1.1.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/theora/tar.gz/v1.1.1",
+    "commit": "7ffd8b2ecfc2d93ae5e16028e7528e609266bfbf",
+    "sha256": "1d5c3b25bbced448f3e741c42df6796e3d5e57136a74bcd68262318290ec2982"
+  },
+  {
+    "name": "opus-v1.3.1.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/opus/tar.gz/v1.3.1",
+    "commit": "e85ed7726db5d677c9c0677298ea0cb9c65bdd23",
+    "sha256": "4834a8944c33a7ecab5cad9454eeabe4680ca1842cb8f5a2437572dbf636de8f"
+  },
+  {
+    "name": "vorbis-v1.3.3.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/vorbis/tar.gz/v1.3.3",
+    "commit": "7798164043197d7e33f02de4353ce2aa5b248225",
+    "sha256": "3dbb847196087dfabc54f24930191ff50f19868f34458c0f5d6f9789eeb675ff"
+  },
+  {
+    "name": "zlib-v1.2.11.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/zlib/tar.gz/v1.2.11",
+    "commit": "cacf7f1d4e3d44d871b605da3b647f07d718623f",
+    "sha256": "629380c90a77b964d896ed37163f5c3a34f6e6d897311f1df2a7016355c45eff"
+  },
+  {
+    "name": "libwebp-v1.3.2.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/libwebp/tar.gz/v1.3.2",
+    "commit": "ca332209cb5567c9b249c86788cb2dbf8847e760",
+    "sha256": "c2c2f521fa468e3c5949ab698c2da410f5dce1c5e99f5ad9e70e0e8446b86505"
+  },
+  {
+    "name": "freetype2-VER-2-10-4.tar.gz",
+    "url": "https://codeload.github.com/ffmpegwasm/freetype2/tar.gz/VER-2-10-4",
+    "commit": "6a2b3e4007e794bfc6c91030d0ed987f925164a8",
+    "sha256": "b1708021058e573847bcf626f81eac02e4fe47a093a98260c1c73c6492b14db0"
+  },
+  {
+    "name": "fribidi-v1.0.9.tar.gz",
+    "url": "https://codeload.github.com/fribidi/fribidi/tar.gz/v1.0.9",
+    "commit": "f9e8e71a6fbf4a4619481284c9f484d10e559995",
+    "sha256": "ef6f940d04213a0fb91a0177b2b57df2031bf3a7e2cd0ee2c6877a160fc206df"
+  },
+  {
+    "name": "harfbuzz-5.2.0.tar.gz",
+    "url": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/5.2.0",
+    "commit": "4a1d891c6317d2c83e5f3c2607ec5f5ccedffcde",
+    "sha256": "a9fd9869efeec4cd6ab34527ed1e82df65be39cbfdb750d02dfa66148eac4c04"
+  },
+  {
+    "name": "libass-0.15.0.tar.gz",
+    "url": "https://codeload.github.com/libass/libass/tar.gz/0.15.0",
+    "commit": "d149636f502f5774ae1a8fb4c554b122674393b2",
+    "sha256": "232b1339c633e6a93c153cac7a483e536944921605f35fcbaedc661c62fb49ec"
+  },
+  {
+    "name": "FFmpeg-n5.1.4.tar.gz",
+    "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/n5.1.4",
+    "commit": "4729204c17f756e186d622060088371d10b34f7e",
+    "sha256": "6ed8ba17d513955cd9a03d0d87195b8eac3d148dcb61ef30ebddf1a3cd718de8"
+  }
+]

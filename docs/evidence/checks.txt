@@ -1,0 +1,50 @@
+> motion-studio@1.0.0 typecheck
+> tsc --noEmit
+> motion-studio@1.0.0 lint
+> eslint src tests
+> motion-studio@1.0.0 test
+> vitest run tests/unit tests/integration
+ Test Files  11 passed (11)
+      Tests  60 passed (60)
+> motion-studio@1.0.0 prebuild
+> motion-studio@1.0.0 prepare:assets
+> motion-studio@1.0.0 build
+> motion-studio@1.0.0 typecheck
+> tsc --noEmit
+✓ 1924 modules transformed.
+✓ built in 4.73s
+> motion-studio@1.0.0 e2e
+> playwright test
+  ✓   1 tests/e2e/accept.spec.ts:142:1 › 29 steps: edit, persist, render, independently decode, reopen full backup (13.5s)
+  ✓   2 tests/e2e/audio.spec.ts:28:1 › PCM analysis, meters, mixer, save, reload and measured WAV download (3.6s)
+  ✓   3 tests/e2e/backup.spec.ts:35:1 › light project keeps edits, relinks a missing original and survives reload (2.8s)
+  ✓   4 tests/e2e/backup.spec.ts:83:1 › manual version restores deleted source and associated clip after a full reload (3.0s)
+  ✓   5 tests/e2e/deliver.spec.ts:3:1 › queue snapshots, preset, cancellation, retry and playback outside the editor (4.6s)
+  ✓   6 tests/e2e/home.spec.ts:3:1 › create, search, rename, duplicate, archive, restore and confirm deletion (3.6s)
+  ✓   7 tests/e2e/home.spec.ts:57:1 › theme, language, learning progress and editable template survive reload (4.4s)
+  ✓   8 tests/e2e/media.spec.ts:8:1 › SVG, captions, still at native size, second sequence and controlled failures (2.3s)
+  ✓   9 tests/e2e/pwa.spec.ts:5:1 › PWA caches only the app, recovers an edit offline and caches FFmpeg on demand (8.1s)
+  ✓  10 tests/e2e/timeline.spec.ts:27:1 › trim, reorder, roll, slide, ripple, grouping, track movement and recovery (4.1s)
+  ✓  11 tests/e2e/timeline.spec.ts:89:1 › asset drag, track lock, duplicate and ripple delete (1.6s)
+  ✓  12 tests/e2e/tools.spec.ts:4:1 › local WASM conversion, proxy generation, persistence, download and removal (7.3s)
+  12 passed (1.0m)
+Canvas 2D OK · Chromium 143.0.7499.0 {"start":[255,0,0],"mid":[127,0,128],"finish":[0,0,255],"end":[0,0,0],"posA":[255,0,0],"posB":[0,255,0],"posC":[0,255,0],"keyed":[255,0,0],"negative":[255,0,255],"gray":[182,182,182],"registered":["brightness","exposure","contrast","saturation","temperature","tint","gamma","highlights","shadows","whites","blacks","grayscale","sepia","invert","blur","sharpen","vignette","pixelate","opacity","chroma"],"edge":[255,0,0],"cutout":[255,0,0],"softened":[255,0,0],"hasText":true,"stays":false,"letterbox":[0,0,0],"center":[255,0,0]}
+Scene detector OK 143.0.7499.0 {
+OK zimg-release-3.0.5.tar.gz
+OK ffmpeg.wasm-v12.15.tar.gz
+OK SDL-release-2.24.2.tar.gz
+OK x264-4-cores.tar.gz
+OK x265-3.4.tar.gz
+OK libvpx-v1.13.1.tar.gz
+OK Ogg-v1.3.4.tar.gz
+OK theora-v1.1.1.tar.gz
+OK lame-master.tar.gz
+OK zlib-v1.2.11.tar.gz
+OK opus-v1.3.1.tar.gz
+OK vorbis-v1.3.3.tar.gz
+OK fribidi-v1.0.9.tar.gz
+OK freetype2-VER-2-10-4.tar.gz
+OK libwebp-v1.3.2.tar.gz
+OK libass-0.15.0.tar.gz
+OK FFmpeg-n5.1.4.tar.gz
+OK harfbuzz-5.2.0.tar.gz

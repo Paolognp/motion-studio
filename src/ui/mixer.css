@@ -1,0 +1,154 @@
+.ms-mixer {
+  color: var(--text);
+  background: var(--panel);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: auto;
+  font-size: 12px;
+}
+.mx-intro,
+.mx-heading,
+.mx-buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mx-intro {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 11px 12px;
+}
+.mx-intro strong {
+  font-size: 13px;
+}
+.mx-strip {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.mx-heading {
+  margin-bottom: 8px;
+}
+.mx-master {
+  background: color-mix(in srgb, var(--accent) 6%, var(--panel));
+}
+.mx-master .mx-heading > svg {
+  color: var(--accent);
+}
+.mx-heading > svg {
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+.mx-strip strong {
+  display: block;
+  flex: 1;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mx-strip button {
+  font-size: 11px;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  border-radius: 5px;
+  padding: 4px 7px;
+  min-height: 23px;
+}
+.mx-strip button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.mx-strip button[aria-pressed='true'] {
+  color: white;
+  background: #6849cb;
+  border-color: #8566ed;
+}
+.mx-strip button:disabled {
+  opacity: 0.45;
+}
+.mx-strip button svg {
+  display: block;
+}
+.mx-intro small,
+.mx-strip small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.mx-strip small.mx-warning,
+.mx-level.mx-over output {
+  color: #f47868;
+}
+.mx-buttons {
+  margin-top: 7px;
+  flex-wrap: wrap;
+}
+.mx-level,
+.mx-fader {
+  display: grid;
+  align-items: center;
+  column-gap: 8px;
+  margin: 3px 0;
+}
+.mx-level {
+  grid-template-columns: minmax(0, 1fr) max-content;
+  margin-bottom: 7px;
+}
+.mx-level > span {
+  position: relative;
+  background: linear-gradient(90deg, #2dafa1, #6adfba 74%, #ffd278 87%, #ef6868);
+  height: 6px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.mx-level i {
+  display: block;
+  position: absolute;
+  right: 0;
+  height: 100%;
+  background: color-mix(in srgb, var(--muted) 13%, var(--bg));
+}
+.mx-level output,
+.mx-fader output {
+  text-align: right;
+  font:
+    10px 'IBM Plex Mono',
+    monospace;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.mx-fader {
+  grid-template-columns: 58px minmax(30px, 1fr) 56px;
+  font-size: 11px;
+}
+.mx-fader input[type='range'] {
+  accent-color: var(--accent);
+  padding: 0;
+  background: none;
+  width: 100%;
+  min-width: 0;
+  height: 15px;
+  margin: 3px 0;
+  cursor: pointer;
+}
+.mx-strip summary {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 11px;
+  margin: 6px 0 0;
+}
+.mx-strip summary:hover {
+  color: var(--text);
+}
+.mx-strip details[open] summary > svg {
+  transform: rotate(90deg);
+}
+.mx-strip summary::-webkit-details-marker {
+  display: none;
+}
+.mx-analysis small {
+  margin-top: 5px;
+}
